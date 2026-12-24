@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mkkim01-cell.github.io/sitemap.xml
